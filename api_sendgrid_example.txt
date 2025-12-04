@@ -1,0 +1,1 @@
+Add /api/sendgrid_send serverless file when deploying to Vercel. See README for example.
